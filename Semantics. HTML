@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <link rel="stylesheet" type="text/css" href="style/css">
+ </head>
+ <body>
+   <header>
+   <h1>Navigational links</h1>
+   <nav>
+    <ul>
+    <li></a href="#home">Home</a></li>
+    <li></a href="#posts">Posts</a></li>
+    <li></a href="#contact">Contact</a></li>
+   </ul>
+  </nav>
+ </header> 
+
+ <main>
+  <section>
+   <articles>
+   <h2>Facts About Dogs</h2>
+      <p>
+      Dogs have a sense of time. It's been proven that they know the difference between an hour and five. If conditioned to, they can predict future events, such as regular walk times.
+      </p>
+    </article>
+  <aside>
+<h2>Facts About Dogs</h2>
+      <p>Dogs have a sense of time. It's been proven that they know the difference between an hour and five. If conditioned to, they can predict future events, such as regular walk times.</p>
+    </article>
+  </section>
+<p>A study was conducted on dogs on being away from their owners for varying hours and the studies have that dogs who were away from their owners showed the greatest amount of afection
+</p>
+    </aside>
+  </section>
+<figure>
+</p>
+    </article>
+  </section>
+<img src="download (1).jpg"/>
+</p>
+    </article>
+  </section>
+<figcaption>A cute dog</figcaption>
+<figure>
+  <audio controls>
+<source src="mixkit-annoyed-big-dog-barking-51.wav">
+</audio>
+<video src="18432483-hd_1080_1920_30fps (1).mp4">
+  </video>
+<embeded src="8ixKaobip.gif">
+</embeded>
